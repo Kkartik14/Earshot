@@ -21,9 +21,9 @@
     "format:check": "prettier --check \"**/*.{ts,tsx,md,json,yaml}\""
   },
   "devDependencies": {
-    "@types/node": "^26.6.3",
-    "prettier": "^3.9.9",
-    "turbo": "^2.11.5",
+    "@types/node": "^26.6.11",
+    "prettier": "^3.10.1",
+    "turbo": "^2.11.13",
     "typescript": "^5.9.3"
   }
 }
